@@ -187,6 +187,8 @@ sidebar_position: 3
 
 支持上传、挂载、卸载和删除 ISO、IMG 镜像，并可查看存储空间和上传进度。
 
+使用前，请在 **高级设置 → USB gadget** 中开启 **虚拟光驱和磁盘**，保存并应用。配置和安全卸载步骤见[自定义 USB 设备](./advanced-usage/usb-gadget.md)。
+
 挂载镜像后，被控设备会将其识别为 USB 存储设备，可用于安装系统、加载驱动或进行离线维护。
 
 :::tip 提示
@@ -200,6 +202,8 @@ sidebar_position: 3
 2. 虚拟声卡
 
 在被控设备上模拟 USB 声卡，将被控设备的音频传输到浏览器播放。
+
+使用前，请在 **高级设置 → USB gadget** 中开启 **UAC1 虚拟声卡**，保存并应用，详见[使用虚拟声卡](./advanced-usage/usb-gadget.md#使用虚拟声卡)。
 
 #### 系统设置
 
@@ -261,7 +265,7 @@ sidebar_position: 3
 
 #### 高级设置
 
-用于配置灵控的远程访问和设备唤醒功能。
+用于配置灵控的远程访问、设备唤醒和 USB 设备功能。
 
 <div style={{textAlign: 'center'}}>
    <img src="/img/linkr/linkr-advance.webp" style={{width: '100%', maxWidth: '1200px'}} />
@@ -274,6 +278,10 @@ sidebar_position: 3
 2. MAC 设备唤醒
 
 通过网络向被控设备发送唤醒指令，实现远程开机。适用于支持 Wake-on-LAN（WoL）的设备。
+
+3. USB gadget
+
+自定义被控设备看到的 USB 厂商名称、产品名称和 VID/PID，并选择键鼠、ACM 剪贴板串口、虚拟声卡和虚拟存储功能。保存设置后还需应用才会生效，详见[自定义 USB 设备](./advanced-usage/usb-gadget.md)。
 
 :::tip 提示
 
